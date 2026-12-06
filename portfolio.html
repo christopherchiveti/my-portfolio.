@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Christopher Chiveti">
+    <title>Contact | Christopher Chiveti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <svg class="name-frame" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+            <path id="name-frame-path" d="M 48 22 H 952 Q 978 22 978 48 V 952 Q 978 978 952 978 H 48 Q 22 978 22 952 V 48 Q 22 22 48 22 Z"></path>
+            <linearGradient id="name-frame-colors">
+                <stop offset="0%" stop-color="#ff465d"></stop>
+                <stop offset="100%" stop-color="#387dff"></stop>
+            </linearGradient>
+        </defs>
+        <use href="#name-frame-path" class="name-frame-border"></use>
+        <text class="name-frame-text">
+            <textPath href="#name-frame-path" textLength="94%" lengthAdjust="spacing">
+                CHRISTOPHER &bull; CHIVETI &bull; CHRISTOPHER &bull; CHIVETI &bull; CHRISTOPHER &bull; CHIVETI &bull; CHRISTOPHER &bull; CHIVETI &bull;
+                <animate class="name-frame-motion" attributeName="startOffset" from="0%" to="100%" dur="36s" repeatCount="indefinite"></animate>
+            </textPath>
+        </text>
+    </svg>
+    <header class="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="logo" href="index.html#home">CC<span>.</span></a>
+            <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="section contact container" id="contact">
+            <div class="contact-heading">
+                <p class="eyebrow">Let's work together</p>
+                <h1>Have a project in mind?</h1>
+            </div>
+            <form class="contact-form" id="contact-form">
+                <label>
+                    Your name
+                    <input type="text" name="name" autocomplete="name" required>
+                </label>
+                <label>
+                    Email address
+                    <input type="email" name="email" autocomplete="email" required>
+                </label>
+                <label class="form-wide">
+                    Subject
+                    <input type="text" name="subject" required>
+                </label>
+                <label class="form-wide">
+                    Message
+                    <textarea name="message" rows="6" required></textarea>
+                </label>
+                <div class="form-wide form-actions">
+                    <button class="button button-primary" type="submit">Send Message</button>
+                    <p class="contact-note">Your email app will open with your message ready to send.</p>
+                </div>
+            </form>
+            <div class="contact-links">
+                <a class="button button-secondary" href="tel:+254794438690">Call Me</a>
+                <a class="button button-secondary" href="mailto:christopherchiveti618@gmail.com">christopherchiveti618@gmail.com</a>
+                <a class="button button-secondary" href="https://www.instagram.com/username/" target="_blank" rel="noopener noreferrer">Instagram: Christopher Chrissma</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="year"></span> Christopher Chiveti</p>
+    </footer>
+</body>
+</html>
